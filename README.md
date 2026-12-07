@@ -1,4 +1,7 @@
 # EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
+## NAME: SANKAR S
+## REG NO: 212224040291
+## DEPT: B.E/CSE
 
 ## Aim: 
 
@@ -120,7 +123,9 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 ## OUTPUT 
 
+<img width="645" height="930" alt="image" src="https://github.com/user-attachments/assets/9a5b4807-52ca-425a-88e5-3523716d42fb" />
 
+<img width="1600" height="706" alt="WhatsApp Image 2026-12-05 at 9 04 04 AM" src="https://github.com/user-attachments/assets/4704eb91-0c04-4021-8bc4-581514362978" />
 
 
 ## Result: 
